@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommender</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <img id="movieimage" src="{{ url_for('static', filename='movie\\anjaan.jpg') }}" alt="Movie poster">
+        <h3 id="movietitle">Please click button to get movies</h3>
+        <button onclick="getmovie()">Recommender</button>    
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
